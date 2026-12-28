@@ -1,41 +1,89 @@
-doc "Awesome Name" {
+doc "Awesome Australia Travel" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
+    custom("Awesome Travel", "https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg", "https://github.com/awelist/awesome-travel"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of resources for traveling in Australia, covering official portals, transport, region guides, national parks, and remote work resources.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | Australia is a unique island continent featuring cosmopolitan coastal cities, vast arid outback deserts, ancient Indigenous heritage, and the world's largest coral reef ecosystem. This list is intended for road-trip travelers, wildlife explorers, scuba diving enthusiasts, and coastal adventurers.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Official & Planning" {
+    | Essential official portals, visa applications, park authorities, and weather forecasting for Australia.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [Tourism Australia (Australia.com)](https://www.australia.com/) - Official tourism portal featuring destination maps, trip itineraries, and visa entry overviews.
+    | - [Department of Home Affairs - Visas](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder) - Official government portal for tourist visas (ETA, eVisitor, Subclass 600) and entry requirements.
+    | - [Parks Australia](https://parksaustralia.gov.au/) - Federal agency managing Commonwealth national parks, including Kakadu and Uluru-Kata Tjuta.
+    | - [Bureau of Meteorology (BOM)](http://www.bom.gov.au/) - National weather agency providing live forecasts, UV warnings, marine conditions, and fire hazard ratings.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Transportation" {
+    | Navigating air routes, interstate rail networks, and regional road transport across the continent.
+    |
+    | - [Qantas Airways](https://www.qantas.com/) - National flag carrier with extensive domestic connections across capital cities and regional towns.
+    | - [Virgin Australia](https://www.virginaustralia.com/) - Major domestic airline servicing key urban and regional routes across Australia.
+    | - [Jetstar Airways](https://www.jetstar.com/au/en/home) - Low-cost domestic carrier offering flights to leisure and metro destinations.
+    | - [Regional Express (Rex)](https://www.rex.com.au/) - Regional airline providing transit to smaller rural and outback communities.
+    | - [Journey Beyond Rail](https://www.journeybeyondrail.com.au/) - Long-distance experiential transcontinental passenger trains, including The Ghan and Indian Pacific.
+  }
+
+  section "Destinations & Regions" {
+    section "New South Wales & Sydney" {
+      | - [Destination NSW (Visit NSW)](https://www.visitnsw.com/) - Official tourism portal for Sydney, Byron Bay, Blue Mountains, and coastal regions.
+      | - [Transport for NSW (Opal)](https://transportnsw.info/) - Route planner and ticketing guide for Sydney Trains, ferries, light rail, and buses.
+    }
+
+    section "Victoria & Melbourne" {
+      | - [Visit Victoria](https://www.visitvictoria.com/) - Comprehensive travel guide for Melbourne, the Great Ocean Road, Yarra Valley, and Grampians National Park.
+      | - [Public Transport Victoria (PTV)](https://www.ptv.vic.gov.au/) - Official journey planner and myki public transit card guide for Melbourne and regional Victoria.
+    }
+
+    section "Queensland & Great Barrier Reef" {
+      | - [Tourism & Events Queensland](https://www.queensland.com/) - Visitor hub for Brisbane, the Gold Coast, Whitsundays, and tropical North Queensland.
+      | - [Great Barrier Reef Marine Park Authority (GBRMPA)](https://www.gbrmpa.gov.au/) - Official environmental authority offering visitor guidelines and reef protection rules.
+    }
+
+    section "Outback & Northern Territory" {
+      | - [Tourism NT](https://northernterritory.com/) - Travel guide for Darwin, Alice Springs, Kakadu National Park, and Red Centre outback routes.
+    }
+
+    section "Western Australia & Tasmania" {
+      | - [Tourism Western Australia](https://www.westernaustralia.com/) - Travel information for Perth, Margaret River, Ningaloo Reef, and the Kimberley region.
+      | - [Discover Tasmania](https://www.discovertasmania.com.au/) - Official tourism authority for Hobart, Cradle Mountain, and island wilderness trails.
     }
   }
 
+  section "Digital Nomad & Working Holiday" {
+    | Resources for extended visitors, remote workers, and Working Holiday Visa holders.
+    |
+    | - [Working Holiday Maker Program](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417) - Information on Subclass 417 and 462 visas allowing extended work and travel stays for eligible ages.
+    | - [Digital Nomads Australia](https://digitalnomads.net.au/) - Community platform with guides on internet infrastructure, local tax obligations, and coworking spaces.
+  }
+
+  section "Safety & Cultural Etiquette" {
+    | Practical advice on bushfire safety, sun protection, coastal water safety, and First Nations cultural respect.
+    |
+    | - [Beachsafe (Surf Life Saving Australia)](https://beachsafe.org.au/) - Real-time coastal safety app tracking lifeguarded beaches, rip currents, and marine stingers.
+    | - [EmergencyPLUS](https://www.emergencyplus.com.au/) - Official Australian emergency locator app utilizing GPS/What3Words to direct emergency services in remote regions.
+    | - [Welcome to Country Etiquette](https://www.indigenous.gov.au/) - Principles for respecting Indigenous Australian heritage, sacred sites, and Traditional Owner protocols.
+  }
+
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [awesome-travel](https://github.com/awelist/awesome-travel)
+    | - [awesome-argentina-travel](https://github.com/awelist/awesome-argentina-travel)
+    | - [awesome-chile-travel](https://github.com/awelist/awesome-chile-travel)
+    | - [awesome-brazil-travel](https://github.com/awelist/awesome-brazil-travel)
+    | - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
+    | - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
   }
 
   section "Contribute" {
@@ -46,16 +94,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
